@@ -1,0 +1,70 @@
+body {
+    background-color: #f0f2f5;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+.card {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    width: 500px;
+    text-align: center;
+    border: black solid 3px ;
+    margin-top: 30px;
+}
+
+h1 { font-size: 2rem; margin-bottom: 20px; }
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #333;
+    border-radius: 8px;
+    box-sizing: border-box;
+    margin-bottom: 15px;
+}
+
+button#btnCrear {
+    background-color: #e36905;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+
+.tarea-item {
+    background-color: #467599;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.iconos {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-check { color: #00ff00; cursor: pointer; }
+
+.btn-del { color: #ffffff; cursor: pointer; }
+
+.btn-edit {
+    cursor: pointer;
+    margin-right: 10px;
+    filter: grayscale(1); /* Para que sea más sutil */
+}
+.btn-edit:hover {
+    filter: grayscale(0);
+}
